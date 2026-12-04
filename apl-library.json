@@ -1,0 +1,20 @@
+{
+  "name": "jsonasobj",
+  "package": "jsonasobj",
+  "version": "1.0.0",
+  "title": "مكتبة jsonasobj — مكتبة jsonasobj للغة APL للغة APL",
+  "description": "مكتبة jsonasobj للغة APL. كلمات عربية للغة APL تلف حزمة jsonasobj.",
+  "entry": "jsonasobj_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonasobj"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonasobj"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonasobj"
+}
